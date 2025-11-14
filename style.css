@@ -1,0 +1,144 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.hero{
+  background-image: url(assets/Background_Intro.svg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: 80%;
+  height: 850px;
+  width: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.about{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  height: 400px;
+  width: 680px;
+  margin-top: -200px;
+  
+}
+h3{
+  color: #C0C4CE;
+  margin-top: 60px;
+  font: var(--subtitle);
+}
+
+h1{
+  color: #E2E4E9;
+  margin-top: 15px;
+  font: var(--title-lg);
+}
+
+p{
+  color: #878EA1;
+  font: var(--text-sm);
+  margin-top: 30px;
+}
+.tech-container{
+  
+  display: flex;
+  position: absolute;
+  margin-top: 280px;
+  gap: 16px;
+}
+.tech-item{
+  color: #C0C4CE;
+  display: flex;
+  gap: 8px;
+  background: #292C34;
+  padding: 10px 20px;
+  border-radius: 24px;
+  font-size: 15px;
+  font: var(--text-md); 
+}
+
+.tech-item span{
+  margin-top: 1px;
+}
+
+.vector{
+  display: flex;
+  justify-content: center;
+  margin-top: -100px;
+}
+
+.topo{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  background-color:#16181D;
+}
+
+#subtitulo{
+  color: #E3646E;
+  font: var(--text-md);
+  padding-top: 180px;
+  margin-bottom: 8px;
+}
+h2{
+  color: #E2E4E9;
+  font: var(--title-md);
+}
+
+.projects{
+  display: grid;
+  justify-content: center;
+  padding-top: 56px;
+  height: 800px;
+  background-color: #16181D;
+}
+
+.project-card{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px;
+  
+  overflow: hidden;
+  width: 1040px;
+  height: 584px;
+  
+}
+
+.card{
+  display: grid;
+  position: relative;
+  height: 280px;
+  width: 330px;
+  border-radius: 20px;
+  background-color: #292C34;
+}
+
+.img-project{
+  /* display: block; */
+  width:306px;
+  height:156px;
+  margin:12px 12px auto;
+  border-radius: 10px;
+  
+}
+
+.section-title{
+  /* display: block; */
+  position: absolute;
+  color: #E2E4E9;
+  font:var(--title-sm);
+  top: 68%;
+  text-align: left;
+  padding-left: 12px;
+  margin-top: 0;
+}
+
+.section-text{
+  font: var(--text-sm);
+  margin-top: 24px;
+  text-align: left;
+  padding-left: 12px;
+  color: #C0C4CE;
+}
